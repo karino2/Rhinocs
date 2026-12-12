@@ -1170,6 +1170,7 @@ function CreateDefaultKeyMap() {
   keymap.defineDefaultSelfInsert();
   keymap.defineKey("Space", ()=> { insert(" "); })
   keymap.defineKey("Return", ()=> { insert("\n"); })
+  keymap.defineKey("Tab", ()=> { insert("\t"); })
   keymap.defineKey("Backspace", delete_backward_char)
   keymap.defineKey("Delete", delete_char);
   keymap.defineKey("Left", backward_char)
